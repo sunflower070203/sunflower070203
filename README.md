@@ -32,7 +32,7 @@ _generated with [Platane/snk](https://github.com/Platane/snk)_
 
 ## 👨‍🎓 About Me
 
-- 🏫 Southeast University (SEU) — Information Engineering
+- 🏫 Southeast University (SEU) — Information Engineering(2025-2029)
 - 🔬 Currently focusing on: Wireless Communication & Machine Learning
 - 💡 Research interests: AI development & applications
 
@@ -53,7 +53,7 @@ _generated with [Platane/snk](https://github.com/Platane/snk)_
 
 ## 👨‍🎓 About Me
 
-- 🏫 东南大学 — 信息工程
+- 🏫 东南大学 — 信息工程(2025-2029)
 - 🔬 当前重心：无线通信、机器学习
 - 💡 研究兴趣：AI 开发与应用
 
