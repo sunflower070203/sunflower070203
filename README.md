@@ -9,15 +9,6 @@
 </p>
 
 <div align="center">
-  <img height="165" src="assets/wordcloud.svg" alt="interest word cloud (AI & wireless communication)" />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sunflower070203&theme=github_dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sunflower070203&theme=github">
-    <img height="165" alt="most used languages" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sunflower070203&theme=github">
-  </picture>
-</div>
-
-<div align="center">
 <i>🌐 Language / 语言: 点击下方标签切换 · click the section below to switch</i>
 </div>
 

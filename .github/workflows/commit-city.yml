@@ -19,7 +19,6 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: dist/city.svg
-          stats_outputs: dist/district.svg
           theme: auto
 
       - name: Put it on the output branch
